@@ -3,7 +3,7 @@
 具身智能 / 机器人学习 + Agent 工程。
 
 - **主线**：LeRobot 仿真、VLA、世界模型；用 Agent 做真实任务。
-- **背景**：环境数据采集与存档 → AI 推理工程 → 具身智能。
+- **背景**：污染物制图与应用 → AI 推理工程 → 具身智能。
 - **作品**：
   - [multimodal-deploy](https://github.com/StorywithLove/multimodal-deploy) — AMD MI300X / ROCm 推理工程：vLLM / SGLang / llama.cpp 实测与部署记录。
   - [storywithlove.github.io](https://storywithlove.github.io/) — 个人项目实验室。
